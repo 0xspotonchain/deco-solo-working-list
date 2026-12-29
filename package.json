@@ -1,0 +1,1 @@
+{"name":"deco-solo-working-list","private":true,"scripts":{"build":"python3 src/build.py","test":"node --test test/validate.test.mjs"},"type":"module"}
