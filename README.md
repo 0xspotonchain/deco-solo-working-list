@@ -21,7 +21,8 @@ See `lanes.md` / `lanes.json` for live counts. **Spent $0 · Withdrawable $0.** 
 9. **Never publish secrets** — seed, private keys, passwords, OTPs, receipts never in chat/repo/logs. Encrypted keystores only; credentials via secure entry. Public addresses/emails only by deco's choice. Email code ≠ provider sign-in.
 10. **Verify with proof** — tx hash, submission ID, confirmation, balance rise. Faucet "success" text ≠ payout. Pending ≠ paid.
 11. **Never remove history** — auto-add/update; parked/skipped/closed stay with exact gate/reason.
-12. **Report complete detail in chat** — steps, tx first+last URLs per chain, quota/balance/gas, links, socials. Never summary-only, never file-only. Times always GMT+7. ZIP only when deco asks.
+12. **Wallet control + backup, never forget backups (deco 2026-12-30)** — always use a wallet we control and can back up. Every new wallet/account: encrypted keystore (0600) + encrypted backup copy created and decrypt-verified (address/hash only, secrets never printed) before it holds value. No custodial/instant/no-backup wallet holds value; if a lane forces one (e.g. LightningFaucet instant account, recovery code emailed to deco Gmail), keep balance $0/withdraw immediately at threshold and flag it. Audit: `~/workspace/wallet-backups-2026-12-30/` (ciphertext copies 0600) + this rule in every lane screen.
+13. **Report complete detail in chat** — steps, tx first+last URLs per chain, quota/balance/gas, links, socials. Never summary-only, never file-only. Times always GMT+7. ZIP only when deco asks.
 
 ## Steps: found → finished
 
