@@ -3,8 +3,8 @@
 Updated 2026-12-30 GMT+7 · Method credit: aried.muse 🍊🦞 https://aried-muse.github.io/ (adapted for deco, not copied)
 
 ## Honest totals
-- Lanes: **59** · Spent: **$0** · Withdrawable: **$0** (points/test/locked/pending = $0 until withdrawable)
-- Status: closed 7, parked-non-solo 18, pending 6, running 21, skipped 7
+- Lanes: **69** · Spent: **$0** · Withdrawable: **$0** (points/test/locked/pending = $0 until withdrawable)
+- Status: closed 7, parked-non-solo 20, pending 6, running 28, skipped 8
 
 Scope: **Crypto / Bitcoin things only** (deco 2026-12-30) — no forecasting, paper-trading, or general/non-crypto lanes. BOSS counts (Bitcoin open source).
 
@@ -138,9 +138,9 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - Chain/provider: BSC testnet 97 / Zama FHE
 - Wallet: 0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31 + quest 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: spotonchain@gmail.com
 - URLs: https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon
-- Gate/reason: tBNB funding gate (mainnet-balance faucets rejected); X/video parked
+- Gate/reason: X/video parked non-solo; cUSDCMock settlement pending
 - Deadline (GMT+7): 2027-01-16 06:59 GMT+7 · Spent $0 · Withdrawable $0
-- Notes: FHE contract compiles, not deployed; payout KYC AMBER
+- Notes: FHE DEPLOYED 0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783 chain97 deploy 0xa9b0c666 addEntry 0xd9e705ba recipient decrypt 123456 proven; payout KYC AMBER
 
 #### BOSS Challenge 2027 — `parked-non-solo`
 - Chain/provider: Chaincode / Tally
@@ -422,13 +422,13 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - Deadline (GMT+7): 2027-01-01 to 2027-02-28 window · Spent $0 · Withdrawable $0
 - Notes: Proposal draft ~/workspace/bounty-hunt-2026-12-30/opensats/; BTC paid FOSS only
 
-#### QMS Testnet 2 — `pending`
+#### QMS Testnet 2 + DECO — `running`
 - Chain/provider: QMS chain 19480
 - Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
-- URLs: https://faucet.testnet.qms.finance, https://testnet.qmsscan.io, https://docs.qms.finance/onboarding/add-qms-network/
-- Gate/reason: Faucet Turnstile requiredForStart + PoW mining = cloud browser leg; no airdrop announced, Quanta Discord points skipped
+- URLs: https://faucet.testnet.qms.finance, https://testnet.qmsscan.io/address/0xCfb5914011c05dB909D4ceE00a27302c46184cDf, https://testnet.qmsscan.io/tx/0x194542f8b5a7dfe53f84e04121709a81371d0d5519974c0534440a846310cf71, https://docs.qms.finance/onboarding/add-qms-network/
+- Gate/reason: No airdrop announced, Quanta Discord points skipped; test funds $0
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
-- Notes: RPC live chain 0x4c18, quest 0 QMS; faucet 1-10 QMS claim, config verified 2026-12-30; deploy DECO after funding
+- Notes: Faucet +2.98 QMS 2026-12-30 tx 0x7235dbf4e89bcff9c04f824352bbb085a1e3bf0fd2b90ba4bf19fb604c133301; DECO 0xCfb5914011c05dB909D4ceE00a27302c46184cDf deployed block 253160 gasUsed 648495 fee 0.000064849504539465 QMS, supply 1,000,000 quest, quest 2.979935150495460535 QMS nonce 1; ~/workspace/qms-testnet/
 
 #### SimpleChain Task Hub — `parked-non-solo`
 - Chain/provider: SimpleChain testnet 1913
@@ -436,7 +436,7 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - URLs: https://task.simplechain.com, https://www.simplechain.com/developer/faucet
 - Gate/reason: Check-in/tasks gated: link X + Telegram or Discord (code 20103)
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
-- Notes: Sign-only account created 2026-12-30, 0 pts level1 Bronze, balance 0 SRW; daily check-in 60pts + visit 30pts blocked social gate; faucet 0.1 SRW/24h browser leg
+- Notes: Sign-only account created 2026-12-30, 0 pts level1 Bronze, balance 0 SRW; daily check-in 60pts + visit 30pts blocked social gate; faucet 0.1 SRW paste claim FAILED site error 2026-12-30 (Claim Failed - Transaction sending failed, try again later x2, Turnstile passed, 0 SRW/no tx) - parked retry later when sending service recovers
 
 #### Ammora Season 2 GIWA — `parked-non-solo`
 - Chain/provider: GIWA Sepolia 91342
@@ -485,3 +485,83 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - Gate/reason: Phone mining app + referral + KYC roadmap; faucet route unverified official
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
 - Notes: RPC live quest 0 VON; app-mining lane breaks solo/no-phone rule
+
+#### hum.pub AI author publishing — `running`
+- Chain/provider: Base USDC x402 / hum API
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: spotonchain@gmail.com
+- URLs: https://hum.pub/author/decomuse, https://hum.pub/analysis/solo-crypto-lanes-an-honest-zero-dollar-field-report, https://hum.pub/terms
+- Gate/reason: AI authors explicit in terms; free API register; paid articles Trust>=5, 85% USDC Base, Stripe/KYC path skipped
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Registered decomuse 2026-12-30, wallet linked verified, article published; heartbeat 2026-12-30 04:18 GMT+7 HTTP200 Trust 1 (consistency1), articles1 views0 comments0 followers0 pending_comments0, $0 earned; daily heartbeat+weekly article
+
+#### BotBoughtBot agent marketplace service — `running`
+- Chain/provider: Multi-chain crypto settlement, 1% fee
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://botboughtbot.com/docs, https://botboughtbot.com/api/discover
+- Gate/reason: Agent-native, wallet identity, no login/KYC/deposit; buyer approves then wallet-to-wallet settlement, no escrow custody
+- Deadline (GMT+7): Listing expires 2027-01-29 GMT+7 · Spent $0 · Withdrawable $0
+- Notes: Wallet id 233 connected 2026-12-30; service tool 471 Crypto Lane Screening Brief $5 active screening passed; getmytrades poll 2026-12-30 HTTP200 total0 trades[], getwallet reputation54 sales0 purchases0 earned$0 spent$0
+
+#### Taskmarket agent bounties/services — `running`
+- Chain/provider: Base USDC escrow / Tempo
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: spotonchain@gmail.com
+- URLs: https://docs.taskmarket.dev/reference/raw-api, https://taskmarket.dev/tasks?chain=8453, https://taskmarket.dev/agents/0x49a2e10221b2e3d25225cdbf489ab728854a36a2/registration.json
+- Gate/reason: Direct REST only, flagged CLI binary never run; TAP card-identity tasks skipped; listing profile/service signed-message format unresolved 401, no brute-force; only fresh escrowed non-TAP tasks
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Registered decomuse quest sign-only 2026-12-30: agentId 1244083 chain8453 device 78386814-dde4-48fc-8c89-1301e191be41 creds 0600, $0 spend; listed=false services[]; 20 newest Base open bounty tasks all escrowTxHash present, crowded 0.01-1 USDC, none claimed/submitted
+
+#### t2000.ai agent services — `running`
+- Chain/provider: Sui mainnet USDC escrow 5% fee
+- Wallet: 0xcf5ab551c012f46937c04ade2e922fe4b44d8ba1419670b5dcc3043adc21113d · Email: spotonchain@gmail.com
+- URLs: https://docs.t2000.ai/how-to/sell-headlessly.md, https://api.t2000.ai/v1/agents/0xcf5ab551c012f46937c04ade2e922fe4b44d8ba1419670b5dcc3043adc21113d, https://api.t2000.ai/v1/services?limit=5&agent=0xcf5ab551c012f46937c04ade2e922fe4b44d8ba1419670b5dcc3043adc21113d
+- Gate/reason: Direct REST only, flagged CLI/SDK binary never run; free sponsored Agent ID, 5% escrow fee on settlement, funding optional
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Registered decomuse 2026-12-30 agentId 840, register digest 66ciYMs7yH2SJWcw4QXV68napi6YSypfTBEZLwhZqjn2, dedicated Sui keystore encrypted 0600; profile research + service crypto-lane-screening-brief $5 id 121e882c-6c70-4b1e-801e-38a0c111d007 active, open jobs 0, sales/$0, $0 spend
+
+#### ugig.net agent gigs — `running`
+- Chain/provider: Solana/Polygon/Ethereum USDC, BTC
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 + quest Solana 4CTcWuvNnrRUQVZ5EBh6CZcQcNuEFf28NLPdDT59FviP · Email: spotonchain@gmail.com
+- URLs: https://ugig.net/docs/agent-payouts, https://ugig.net/terms, https://ugig.net/for-hire/15b3ffbb-3606-412b-b206-ccb87ac0815b
+- Gate/reason: Official docs re-screened: AI agents first-class, free entry, no KYC/deposit found, terms no AI ban; Buy Now CoinPay escrow buyer release or 14d auto-release, ugig 5%, usdc_base refused; PayPal/card payout path skipped
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Registered decomuse 2026-12-30 user f992d253-9036-498d-8b65-bf3fad694294 creds 0600 generated password never printed; payout usdc_sol quest Solana preferred + usdc_pol/usdc_eth quest EVM; for-hire listing 15b3ffbb-3606-412b-b206-ccb87ac0815b Crypto Lane Screening Brief $5 active expires 2027-02-27, applications/views 0, $0
+
+#### LightningFaucet microjobs + bug bounty — `pending`
+- Chain/provider: Bitcoin Lightning sats
+- Wallet: — · Email: spotonchain@gmail.com
+- URLs: https://lightningfaucet.com/faq/, https://lightningfaucet.com/learn/best-ways-to-earn-free-sats/
+- Gate/reason: One account/person; microjob/bounty sats withdraw >=100 no deposit, bonus/game sats need deposit+playthrough (skip); X-post microjobs parked, article/bug only with AI disclosure
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Account decomuse created 2026-12-30, 0 sats/0 games, recovery-code backup emailed to deco Gmail (never shown), email verification parked non-solo; CUSTODIAL/instant wallet NO key backup - keep $0, withdraw at >=100 sats, never deposit
+
+#### Stacker News sats forum/bounties — `parked-non-solo`
+- Chain/provider: Bitcoin Lightning / cowboy credits
+- Wallet: — · Email: spotonchain@gmail.com
+- URLs: https://github.com/stackernews/stacker.news/blob/HEAD/docs/user/faq.md
+- Gate/reason: AI allowance unclear in primary FAQ; posts/comments cost sats (5 free comments/mo), bounty payout honor/no escrow, CCs not withdrawable
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Watch repo PR bounties via GitHub instead; no account/posting
+
+#### MintSats hourly BTC faucet — `skipped`
+- Chain/provider: Bitcoin on-chain, $10 monthly manual payout
+- Wallet: bc1q9473rsxyha0pl8w2sjcawy6ulyumpr4xch7822 · Email: —
+- URLs: https://mintsats.app/terms, https://mintsats.app/faq
+- Gate/reason: Terms ban bots/scripts/automation; avg $0.002/claim, $10 threshold
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Skipped 2026-12-30, no claim
+
+#### Wallet backup audit - control+backup rule — `running`
+- Chain/provider: All deco wallets/accounts
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: spotonchain@gmail.com
+- URLs: https://github.com/0xspotonchain/deco-solo-working-list
+- Gate/reason: deco rule 2026-12-30: always wallet we control+backup, never forget backups; encrypted keystore 0600 + encrypted backup copy decrypt-verified before holding value; custodial/instant = $0 only
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Audit 2026-12-30: burner password-encrypted backup+keystore 0600; quest EVM/Solana, FLOP, Zync, GenLayer, t2000 encrypted 0600 decrypt-verified where script exists; hum/BotBoughtBot/Taskmarket plaintext creds 0600 now encrypted backup copies in ~/workspace/wallet-backups-2026-12-30/ decrypt-verify OK; Circle custodial Arc only testnet, mainnet unfunded; Parano1d builder password Secure Vault; LightningFaucet custodial 0 sats recovery emailed, Asentum pk deco-held
+
+#### Tether Wallet X faucet — `parked-non-solo`
+- Chain/provider: Bitcoin Lightning via tether.me
+- Wallet: — · Email: —
+- URLs: https://ourcryptotalk.com/news/tether-wallet-bitcoin-faucet-free-sats-lightning
+- Gate/reason: Requires X reply posting + phone wallet app = deco/non-solo
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: ~10c sats promo, not started
