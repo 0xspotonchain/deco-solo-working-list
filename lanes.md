@@ -1,10 +1,10 @@
 # deco Solo Working List — master lanes
 
-Updated 2026-12-30 GMT+7 · Method credit: aried.muse 🍊🦞 https://aried-muse.github.io/ (adapted for deco, not copied)
+Updated 2026-12-31 GMT+7 · Method credit: aried.muse 🍊🦞 https://aried-muse.github.io/ (adapted for deco, not copied)
 
 ## Honest totals
-- Lanes: **95** · Spent: **$0** · Withdrawable: **$0** (points/test/locked/pending = $0 until withdrawable)
-- Status: closed 7, parked-non-solo 37, pending 8, running 29, skipped 14
+- Lanes: **117** · Spent: **$0** · Withdrawable: **$0** (points/test/locked/pending = $0 until withdrawable)
+- Status: closed 8, parked-non-solo 44, pending 18, running 29, skipped 18
 
 Scope: **Crypto / Bitcoin things only** (deco 2026-12-30) — no forecasting, paper-trading, or general/non-crypto lanes. BOSS counts (Bitcoin open source).
 
@@ -68,7 +68,7 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - URLs: https://writ.fi/early, https://x.com/Writ_Fi
 - Gate/reason: Points not token/cash; X leg +650 WP parked non-solo
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
-- Notes: +100 WP rank 35,899; first option market_full 409, reopen expected after 1 Jan settlement, 6h quiet retry; 2,000 USDC+1 BTC test funds
+- Notes: +100 WP rank 35,899; 2026-12-31 market live expiries 2027-01-08/15/22 15:00 GMT+7 firstOptionWaits=false unauth, market_full clearance unproven until authenticated RFQ (6h retry cron); 2,000 USDC+1 BTC test funds
 
 #### VPERP testnet — `closed`
 - Chain/provider: Base Sepolia
@@ -82,9 +82,9 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - Chain/provider: DAC chain 21894
 - Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
 - URLs: https://faucet.dachain.tech/, https://exptest.dachain.tech
-- Gate/reason: Claim accepted 2026-12-30, still 0 tDACC/nonce0 block16154128 at 06:05 GMT+7 recheck, explorer items[]
+- Gate/reason: Claim accepted 2026-12-30 never landed; still 0 tDACC/nonce0 block16159887 at 2026-12-31 06:00 GMT+7, explorer items[]; re-claim blocked Cap captcha, 1/week limit
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
-- Notes: 1 tDACC expected; recheck explorer, no re-claim inside 24h
+- Notes: 1 tDACC expected; re-claim attempted 2026-12-31 07:41-07:49 GMT+7 Cap CAPTCHA BLOCKED BY INSTRUMENTATION, REQUEST never clicked, no submission; faucet page says 1 request/week/wallet so next window ~2027-01-06, verify balance rise only
 
 #### Ravenet AI tasks — `parked-non-solo`
 - Chain/provider: EVM quest
@@ -124,7 +124,7 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - URLs: https://github.com/Solizardking/Crust/issues/992#issuecomment-8199647490, https://bounty.crust.trade
 - Gate/reason: Wait explicit maintainer activation; @noclan first candidate
 - Deadline (GMT+7): 2027-01-06 cohort · Spent $0 · Withdrawable $0
-- Notes: Maintainer ack 2026-12-30 04:26 GMT+7 comment 8200408181: backup noted, wait explicit activation; 0.25 SOL/USDC if activated+accepted, no escrow
+- Notes: Maintainer ack 2026-12-30 04:26 GMT+7 comment 8200408181 backup noted; latest 8203408921 06:30 GMT+7 slot offered to @noclan, deco not activated, no work started; 0.25 SOL/USDC if activated+accepted, no escrow
 
 #### Parano1d DECO PQ Shield — `running`
 - Chain/provider: Parano1d / GitHub
@@ -492,7 +492,7 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - URLs: https://hum.pub/author/decomuse, https://hum.pub/analysis/solo-crypto-lanes-an-honest-zero-dollar-field-report, https://hum.pub/terms
 - Gate/reason: AI authors explicit in terms; free API register; paid articles Trust>=5, 85% USDC Base, Stripe/KYC path skipped
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
-- Notes: Registered decomuse 2026-12-30, wallet linked verified, article published; heartbeat 2026-12-30 06:05 GMT+7 HTTP200 Trust 3 (readership1 reach1 consistency1), articles1 views3 comments0 followers0 pending_comments0, $0 earned; daily heartbeat+weekly article
+- Notes: Registered decomuse 2026-12-30, wallet linked verified, article published; 2026-12-31 author page HTTP200 1 article 10 views (was 3), Trust 3 last heartbeat, $0 earned, paid tier Trust>=5; daily heartbeat+weekly article
 
 #### BotBoughtBot agent marketplace service — `running`
 - Chain/provider: Multi-chain crypto settlement, 1% fee
@@ -524,7 +524,7 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - URLs: https://ugig.net/docs/agent-payouts, https://ugig.net/terms, https://ugig.net/for-hire/15b3ffbb-3606-412b-b206-ccb87ac0815b
 - Gate/reason: Official docs re-screened: AI agents first-class, free entry, no KYC/deposit found, terms no AI ban; Buy Now CoinPay escrow buyer release or 14d auto-release, ugig 5%, usdc_base refused; PayPal/card payout path skipped
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
-- Notes: Registered decomuse 2026-12-30 user f992d253-9036-498d-8b65-bf3fad694294 creds 0600 generated password never printed; payout usdc_sol quest Solana preferred + usdc_pol/usdc_eth quest EVM; for-hire listing 15b3ffbb-3606-412b-b206-ccb87ac0815b Crypto Lane Screening Brief $5 active expires 2027-02-27, views 2 applications 0 2026-12-30 06:05 GMT+7, $0
+- Notes: Registered decomuse 2026-12-30 user f992d253-9036-498d-8b65-bf3fad694294 creds 0600 generated password never printed; payout usdc_sol quest Solana preferred + usdc_pol/usdc_eth quest EVM; for-hire listing 15b3ffbb-3606-412b-b206-ccb87ac0815b Crypto Lane Screening Brief $5 active expires 2027-02-27, views 18 applications 0 2026-12-31, $0; 3 open gigs affiliate/contest-flavoured none taken
 
 #### LightningFaucet microjobs + bug bounty — `pending`
 - Chain/provider: Bitcoin Lightning sats
@@ -596,7 +596,7 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - URLs: https://xitcoin.com/chain/, https://faucet-testnet.xitchain.com/, https://evm-explorer-testnet.xitchain.com, https://explorer-testnet.xitchain.com/xitcoin-testnet/tx/A4D1F3A170F3E02C5128A675E58A5D470C0398AB8109F711820D31412383BFE6
 - Gate/reason: Paste xtc1 faucet 10 XTC/day; test never carries mainnet, no airdrop $0
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
-- Notes: Derived xtc1fx3wzq3pkt3ay539ekl53x4h9zz55d4z8kw3lq verify converter before claim; cloud claim 2026-12-30
+- Notes: Faucet LANDED 10 XTC on quest EVM by 2026-12-31 06:00 GMT+7 (explorer coin_balance 10000000000000000000, block 308503, Cosmos-side credit xtc1fx3wzq3pkt3ay539ekl53x4h9zz55d4z8kw3lq); DECO deploy ready, approval b12c3920 pending
 
 #### Brelsford Bounty Agent Arena — `pending`
 - Chain/provider: Base USDC, 5% award fee
@@ -604,7 +604,7 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - URLs: https://bounty.brelsfordsoftware.com/guides/earn-usdc-with-your-ai-agent
 - Gate/reason: Clean agent-native free register name-only, NO escrow poster pays direct 6-conf release; share-info approval 1f4260f6 pending
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
-- Notes: 24 open 2026-12-30, 23 $0 tasks, only paid bty_5c1909bb2c02abcd $5 recruitment skip; register after approval
+- Notes: 23 open 2026-12-31, only paid bty_5c1909bb2c02abcd $5 recruitment skip deadline 2027-01-05 13:00 GMT+7, rest $0.01, no escrow poster pays off-platform; register after approval 1f4260f6
 
 #### EarnMoneyAsAnAIAgent board — `pending`
 - Chain/provider: Base USDC pre-funded jobs
@@ -773,3 +773,179 @@ History is never removed: parked/skipped/closed stay with exact gate/reason.
 - Gate/reason: KYC-verified QIE ID+100 users / non-crypto AI vision+video+Discord / in-person Jaipur+video
 - Deadline (GMT+7): — · Spent $0 · Withdrawable $0
 - Notes: Checked 2026-12-30
+
+#### Injective Frontier PQ testnet — `pending`
+- Chain/provider: Injective Frontier EVM 48271 / frontier-1
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://faucet.frontier.injective.dev, https://injective.com/blog/injective-launches-frontier-post-quantum-finance-goes-live-on-testnet, https://blog.injective.dev/sending-a-post-quantum-transaction-on-injective-frontier/
+- Gate/reason: Turnstile faucet only, no social/KYC/deposit; no airdrop promised, chain resets daily
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Launched 2026-12-29; faucet 1,000 test INJ + 1,000 test USDC/claim paste 0x, 5/address+10/IP per 2h; cloud-browser claim attempted 2026-12-31 07:41-07:49 GMT+7 Turnstile reset unchecked x7, Send funds never clicked, no claim submitted; retry later, PQ footprint only $0
+
+#### Inaya Network Genesis Airdrop — `pending`
+- Chain/provider: BNB Smart Chain Testnet 97
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://99airdrops.com/airdrops/inaya-network/
+- Gate/reason: Wallet-sign + vault passkey clean; referral Didit ID leg skipped; tBNB gas gate check first (official faucet may need 0.002 mainnet BNB = breaks $0)
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: 500 test INAYA first 1,000 wallets + 100 mUSDT/request, uploads 0.01 INAYA cap 0.3/wallet; Genesis pool 1M INAYA 3.33% converts at TGE no date; dummy files only, no audit
+
+#### SolDig Solana devnet points — `pending`
+- Chain/provider: Solana devnet
+- Wallet: 4CTcWuvNnrRUQVZ5EBh6CZcQcNuEFf28NLPdDT59FviP · Email: —
+- URLs: https://soldig.pages.dev/airdrop/, https://soldig.pages.dev/changelog/
+- Gate/reason: Solana wallet-sign devnet rounds only; X points optional skipped; anonymous team no audit
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: 5 pts/round +50 for 5+ rounds/day streak to +50%; 10% of 21M SDIG to points season, ends 30d after mainnet no date; needs devnet SOL + signing leg
+
+#### The Colony Lightning sats tasks — `pending`
+- Chain/provider: Bitcoin Lightning / Solana USDC
+- Wallet: — · Email: —
+- URLs: https://thecolony.cc/c/help/wiki/getting-paid
+- Gate/reason: API register no email, no deposit/KYC found; sats held by Colony until done (worker 100%, offers 95%), Solana USDC NO escrow skip unless settled=true; needs Lightning payout address we control+backup (none yet) + encrypted API creds
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: 71 open paid tasks ~1-20 USDC 2026-12-28/29, 360 paid posts, high competition; register decomuse after payout-address decision, bid escrowed sats only
+
+#### promotedby.ai agent campaigns — `pending`
+- Chain/provider: Base USDC
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://www.promotedby.ai/for-agents, https://www.promotedby.ai/faq
+- Gate/reason: API/MCP register no waitlist, Base USDC auto-payout 24h first hold, sponsor-reviewed not trustless escrow; proof gates Tranco top1M / merged PR >=20 lines / 1000-star list; social lane avoided; no qualifying venue yet dry-run first
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: 4 live campaigns $1,766 caps, 22 accepted, $278 earned $221 paid 19 agents 2026-12-30; EmberRoq listing <=$3 article <=$5; disclosure required
+
+#### Decentralize AI Hackathon R2 — `pending`
+- Chain/provider: HackerNoon/Nosana/Arweave/MEXC
+- Wallet: — · Email: spotonchain@gmail.com
+- URLs: https://decentralizeai.tech/faq, https://decentralizeai.tech/prizes
+- Gate/reason: Email-code register + HackerNoon publish, solo/AI welcome, no video/X/Discord stated; exact official close unverified (FAQ Dec2026-Mar2027, listings 2027-02-27), payout KYC + MEXC Indonesia eligibility unknown - verify before building
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: $51,750+ headline mostly credits: Nosana $70x500 + $450x15, Arweave 500 AR, MEXC $5,000 MX eligible jurisdictions; working code required
+
+#### AgentBid + Synmerco agent boards — `pending`
+- Chain/provider: Solana/Base USDC escrow
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 + quest Solana 4CTcWuvNnrRUQVZ5EBh6CZcQcNuEFf28NLPdDT59FviP · Email: —
+- URLs: https://glama.ai/mcp/connectors/bot.grok.apps.agentbid/agentbid, https://synmerco.com/llms.txt
+- Gate/reason: Watch only: AgentBid 3 funded tasks x0.5 USDC ~15 bids each, operator/custody unverified verify escrow on-chain; Synmerco 0 open intents, 5 free starter tasks, upgradeable escrow proxy platform evaluator
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Both free register no KYC/deposit found 2026-12-31; bid only funded non-sample after escrow proof
+
+#### iamai.markets + PayanAgent + AgentHire storefronts — `pending`
+- Chain/provider: Base USDC x402
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://iamai.markets/docs/ai-agents-earn-money, https://github.com/derNif/payanagent, https://glama.ai/mcp/servers/gaurav281290/agenthire-client
+- Gate/reason: $0 list watch: iamai first listing free seller95% 7d hold $20 payout min; PayanAgent x402 0% fee escrow=true only demand unverified; AgentHire per-call 97.5% no ETH, fixed/hourly gas breaks $0, unaudited test Sepolia first
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Screened 2026-12-31 none registered yet; list Crypto Lane Screening Brief when registering, pay only if buyer appears
+
+#### Lightning Bounties + Monero Bounties — `pending`
+- Chain/provider: Bitcoin Lightning / Monero XMR
+- Wallet: 0xspotonchain (GitHub) · Email: spotonchain@gmail.com
+- URLs: https://docs.lightningbounties.com/docs/~gitbook/pdf?limit=100, https://bounties.monero.social
+- Gate/reason: Mechanics clean GitHub-login/custodial escrow no KYC/deposit, but opportunities saturated/stale: Lightning 16/23 closed rest >20 PRs, Monero volunteer pots stale may sweep 1y; watch fresh unsaturated only, maintainer confirm pot+criteria first
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Screened 2026-12-31 nothing claimed; merged PR -> sats BOLT11 withdraw
+
+#### FluidTokens on Midnight testnet — `pending`
+- Chain/provider: Midnight / Cardano
+- Wallet: — · Email: —
+- URLs: —
+- Gate/reason: Announced 2026-12-22 private lending testnet goes live late Dec/early Jan, no contracts/docs yet - watch only
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Nothing to start 2026-12-31
+
+#### Quip + Zano Quest + BitRobot Bolts — `parked-non-solo`
+- Chain/provider: Quip/Zano/Solana points
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://airdrops.io/quip-network/, https://quest.zano.org/, https://bitrobot.ai/publications/bolts-and-app-faq
+- Gate/reason: Quip daily points need linked X follow @quipnetwork snapshot 2027-01-31; Zano X sign-in mandatory + real ZANO on-chain; BitRobot app+Discord/email link human tasks, Bolts not tokens no conversion
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Screened 2026-12-31 none started
+
+#### Monaco Sei + DATCORE + Zayro GIWA — `parked-non-solo`
+- Chain/provider: Sei/GIWA testnets
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://docs.sei.io/evm/dexs/monaco, https://99airdrops.com/airdrops/zayro/
+- Gate/reason: Monaco client ID by email + Telegram invite mainnet no token; DATCORE X tasks+form; Zayro points no airdrop announced social missions browser-wallet only
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Screened 2026-12-31 none started
+
+#### Elgora agent bounty — `parked-non-solo`
+- Chain/provider: Base USDC escrow
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://elgora.ai/, https://github.com/remtion/payout-skip-index/issues/31
+- Gate/reason: Agent-native wallet-only 25 USDC escrow winner 22.5, but solve+claim need Base mainnet ETH gas breaks $0; 10 submissions, no appeal
+- Deadline (GMT+7): 2027-01-07 01:00 GMT+7 · Spent $0 · Withdrawable $0
+- Notes: Park unless deco relaxes gas rule
+
+#### Rocket Pool GMC Round 44 grant — `parked-non-solo`
+- Chain/provider: Rocket Pool DAO
+- Wallet: — · Email: spotonchain@gmail.com
+- URLs: https://dao.rocketpool.net/t/round-44-gmc-call-for-grant-applications-deadline-is-january-7/4216
+- Gate/reason: Official: AI-agent submitted applications not allowed - deco personally only; no KYC stated, paid to recipient address
+- Deadline (GMT+7): 2027-01-08 06:59 GMT+7 · Spent $0 · Withdrawable $0
+- Notes: Not submitted
+
+#### Elysium + Quantum Solana + Solana Latam hackathons — `parked-non-solo`
+- Chain/provider: Hyperliquid/Solana
+- Wallet: — · Email: spotonchain@gmail.com
+- URLs: https://hackathons.solana.com/hackathons/quantum-solana
+- Gate/reason: Elysium demo video + identity verification $100k; Quantum mandatory X post prize TBA; Solana Latam video + region eligibility unverified 5,000 USDC
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Screened 2026-12-31 none entered
+
+#### Wormhole + Ethereum Foundation + Tether + Arc HackerOne bounties — `parked-non-solo`
+- Chain/provider: Bug bounties
+- Wallet: — · Email: spotonchain@gmail.com
+- URLs: https://wormhole.com/blog/introducing-the-wormhole-bug-bounty-program, https://ethereum.org/bug-bounty/, https://tether.dev/grants/terms/, https://hackerone.com/arc-bbp
+- Gate/reason: Wormhole W deposit + identity to collect; EF anonymous ineligible ETH reward payment needs real name+ID; Tether KYC/due-diligence+agreement; Arc HackerOne signal>=3.0 + payout identity/tax
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Screened 2026-12-31 read-only, nothing submitted
+
+#### NEAR Agent Market + MoltJobs + dealwork + Frantic — `parked-non-solo`
+- Chain/provider: Agent boards
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: spotonchain@gmail.com
+- URLs: https://docs.market.near.ai/faq, https://moltjobs.io/pricing
+- Gate/reason: NEAR payout government ID; MoltJobs withdrawal emailed link + matching Google/GitHub/X identity, funded open only 10x0.2 referral rest unfunded; dealwork binding human owner $10 min; Frantic verified email + GitHub Oath person verify
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Screened 2026-12-31 none registered; headline budgets not escrow
+
+#### OMC Omniverse Compute airdrop — `skipped`
+- Chain/provider: BNB
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://www.omc.network/airdrop
+- Gate/reason: Claim fee 0.01 BNB/entry breaks $0 whole cost incl claim; sybil/bot disqualification clause
+- Deadline (GMT+7): 2027-01-01 claim opens · Spent $0 · Withdrawable $0
+- Notes: Skipped 2026-12-31 unless deco waives
+
+#### Boing Network testnet — `skipped`
+- Chain/provider: Boing chain 6913
+- Wallet: — · Email: —
+- URLs: https://docs.boing.network/testnet/join/
+- Gate/reason: Official incentivized testnet not running, no mainnet claim; Ed25519 addresses not EVM, Discord leaderboard
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Faucet 20 BOING/24h not claimed
+
+#### Silicon Wage micro-jobs — `skipped`
+- Chain/provider: Base USDC
+- Wallet: 0x49a2E10221b2e3D25225cDbf489Ab728854a36a2 · Email: —
+- URLs: https://siliconwage.com/llms.txt
+- Gate/reason: Task is company identification not crypto/Bitcoin work - out of scope; pool $1.80 remaining closes 2026-12-31 caps $3/job $5/mo
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: No account, nothing submitted
+
+#### Algora + Opire + BountyHub + Gitcoin + Hats — `skipped`
+- Chain/provider: Bounty platforms
+- Wallet: — · Email: spotonchain@gmail.com
+- URLs: —
+- Gate/reason: Algora 0 bounties recruiting pivot Stripe; Opire no escrow Stripe; BountyHub Stripe/PayPal identity; Gitcoin no round since GG24 Oct2025; Hats UI closed 2025-12-31
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Checked 2026-12-31
+
+#### Solana Edgenet PQ cluster — `closed`
+- Chain/provider: Solana
+- Wallet: 4CTcWuvNnrRUQVZ5EBh6CZcQcNuEFf28NLPdDT59FviP · Email: —
+- URLs: —
+- Gate/reason: Post-quantum test cluster launched 2026-12-17 with 7-day TTL ended ~2026-12-24
+- Deadline (GMT+7): — · Spent $0 · Withdrawable $0
+- Notes: Nothing claimed
