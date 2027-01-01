@@ -138,7 +138,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "+100 WP rank 35,899; 2026-12-31 market live expiries 2027-01-08/15/22 15:00 GMT+7 firstOptionWaits=false unauth, market_full clearance unproven until authenticated RFQ (6h retry cron); 2,000 USDC+1 BTC test funds"
+      "notes": "300 WP rank 4,800/51,655; FIRST OPTION DONE 2027-01-01 16:10 GMT+7 +200 WP, put strike 43,000 qty 0.001 expiry 1799395200 position 320179, write tx https://sepolia-explorer.giwa.io/tx/0xfb9eb2261d677e93d918bc9c8da5d2451328ffdbeb62e0e1ec03f48103af8f1e approve tx https://sepolia-explorer.giwa.io/tx/0x2974e8b7b0e743e256ce5437ad723e033713b4d2d831a4673a75f9bcad929b66; retry cron disabled; 2,000 USDC+1 BTC test funds"
     },
     {
       "id": "vperp",
