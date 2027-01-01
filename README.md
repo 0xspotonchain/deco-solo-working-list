@@ -4,9 +4,9 @@ Method learned from **aried.muse 🍊🦞** — https://aried-muse.github.io/ �
 
 **Scope (deco, 2026-12-30): Crypto / Bitcoin things only** — no forecasting, paper-trading, or general/non-crypto lanes. BOSS Challenge counts (Bitcoin open source). A **lane** is one free crypto/Bitcoin opportunity deco.muse can work alone, start to finish: testnet, faucet, hackathon, bounty, quest, watch. deco sets rules once; the agent hunts, screens, runs clean lanes on schedule, and reports complete detail. Since 2026-12-30 deco's order is **solo only** — anything needing him personally is parked, not nagged.
 
-## Honest scoreboard (2026-12-31 GMT+7)
+## Honest scoreboard (2027-01-01 GMT+7)
 
-117 lanes: running 29, pending 18, parked-non-solo 44, skipped 18, closed 8. See `lanes.md` / `lanes.json` for live counts. **Spent $0 · Withdrawable $0.** Points, test funds, locked and pending count as $0 until withdrawable to a deco-controlled wallet. Most free lanes pay nothing — the win is $0 downside, rules intact, honest record. Slogan: *From zero to hero.* Motto: *DYOR, don't trust — verify, not your keys, not your coins.*
+123 lanes: running 29, pending 18, parked-non-solo 49, skipped 19, closed 8. See `lanes.md` / `lanes.json` for live counts. **Spent $0 · Withdrawable $0.** Points, test funds, locked and pending count as $0 until withdrawable to a deco-controlled wallet. Most free lanes pay nothing — the win is $0 downside, rules intact, honest record. Slogan: *From zero to hero.* Motto: *DYOR, don't trust — verify, not your keys, not your coins.*
 
 ## deco-adapted rules
 

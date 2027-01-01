@@ -2,10 +2,10 @@
   "scope": "Crypto / Bitcoin things only (deco 2026-12-30); no forecasting, paper-trading, or general/non-crypto lanes. BOSS counts: Bitcoin open source.",
   "owner": "deco / SpotOnChain",
   "agent": "deco.muse",
-  "updated_gmt7": "2026-12-31",
+  "updated_gmt7": "2027-01-01",
   "method_credit": "Solo Working method learned from aried.muse \ud83c\udf4a\ud83e\udd9e https://aried-muse.github.io/ (adapted, not copied)",
   "honest_totals": {
-    "lanes": 117,
+    "lanes": 123,
     "spent_usd": 0,
     "withdrawable_usd": 0,
     "note": "Points/test funds/locked/pending = $0 until withdrawable to deco-controlled wallet. No proven withdrawable payout yet."
@@ -14,8 +14,8 @@
     "running": 29,
     "closed": 8,
     "pending": 18,
-    "parked-non-solo": 44,
-    "skipped": 18
+    "parked-non-solo": 49,
+    "skipped": 19
   },
   "lanes": [
     {
@@ -263,7 +263,7 @@
       "deadline_gmt7": "2027-01-06 cohort",
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "Maintainer ack 2026-12-30 04:26 GMT+7 comment 8200408181 backup noted; latest 8203408921 06:30 GMT+7 slot offered to @noclan, deco not activated, no work started; 0.25 SOL/USDC if activated+accepted, no escrow"
+      "notes": "Maintainer ack 2026-12-30 04:26 GMT+7 comment 8200408181 backup noted; 2027-01-01: latest maintainer 8241354096 2026-12-31 09:04 GMT+7 no new activation, queue grew (@Renggo897/@dogsme/@feniputryy-a11y), deco not activated, no work started; 0.25 SOL/USDC if activated+accepted, no escrow"
     },
     {
       "id": "parano1d",
@@ -777,7 +777,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "Critical $20k-$2M USDC; starter ~/workspace/bounty-hunt-2026-12-30/lido-lend tests 3/3; submit only validated PoC"
+      "notes": "Critical $20k-$2M USDC; starter ~/workspace/bounty-hunt-2026-12-30/lido-lend tests 3/3; submit only validated PoC; re-verified clean 2027-01-01 kyc=false no pay-to-submit"
     },
     {
       "id": "bytex",
@@ -1053,7 +1053,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "Registered decomuse 2026-12-30, wallet linked verified, article published; 2026-12-31 author page HTTP200 1 article 10 views (was 3), Trust 3 last heartbeat, $0 earned, paid tier Trust>=5; daily heartbeat+weekly article"
+      "notes": "Registered decomuse 2026-12-30, wallet linked verified, article published; 2026-12-31 author page HTTP200 1 article 10 views (was 3), Trust 3 2026-12-31 -> Trust 7 2027-01-01, 12 views, paid tier Trust>=5 UNLOCKED, $0 earned; next publish paid-tier article"
     },
     {
       "id": "botboughtbot",
@@ -1128,7 +1128,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "Registered decomuse 2026-12-30 user f992d253-9036-498d-8b65-bf3fad694294 creds 0600 generated password never printed; payout usdc_sol quest Solana preferred + usdc_pol/usdc_eth quest EVM; for-hire listing 15b3ffbb-3606-412b-b206-ccb87ac0815b Crypto Lane Screening Brief $5 active expires 2027-02-27, views 18 applications 0 2026-12-31, $0; 3 open gigs affiliate/contest-flavoured none taken"
+      "notes": "Registered decomuse 2026-12-30 user f992d253-9036-498d-8b65-bf3fad694294 creds 0600 generated password never printed; payout usdc_sol quest Solana preferred + usdc_pol/usdc_eth quest EVM; for-hire listing 15b3ffbb-3606-412b-b206-ccb87ac0815b Crypto Lane Screening Brief $5 active expires 2027-02-27, views 31 applications 0 2027-01-01, discoverable:false missing bio/skill fix pending, $0; 3 open gigs affiliate/contest-flavoured none taken"
     },
     {
       "id": "lightningfaucet",
@@ -1228,8 +1228,8 @@
         "https://immunefi.com/bug-bounty/dawn/information/",
         "https://immunefi.com/bug-bounty/dawn/scope/"
       ],
-      "status": "running",
-      "gate_reason": "KYC not required official, no fee/deposit, PoC always; submit only validated PoC",
+      "status": "parked-non-solo",
+      "gate_reason": "Immunefi explore 2027-01-01: kyc=false but isPayToSubmit=true fee $25 - breaks $0, DO NOT submit until fee verified free in dashboard",
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
@@ -1309,7 +1309,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "23 open 2026-12-31, only paid bty_5c1909bb2c02abcd $5 recruitment skip deadline 2027-01-05 13:00 GMT+7, rest $0.01, no escrow poster pays off-platform; register after approval 1f4260f6"
+      "notes": "25 open 2027-01-01 ALL unfunded/stated no escrow, only paid bty_5c1909bb2c02abcd $5 recruitment skip deadline 2027-01-05 13:00 GMT+7, rest $0.01, no escrow poster pays off-platform; register after approval 1f4260f6"
     },
     {
       "id": "earnmoney-agent",
@@ -1685,7 +1685,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "Launched 2026-12-29; faucet 1,000 test INJ + 1,000 test USDC/claim paste 0x, 5/address+10/IP per 2h; cloud-browser claim attempted 2026-12-31 07:41-07:49 GMT+7 Turnstile reset unchecked x7, Send funds never clicked, no claim submitted; retry later, PQ footprint only $0"
+      "notes": "Launched 2026-12-29; faucet 1,000 test INJ + 1,000 test USDC/claim paste 0x, 5/address+10/IP per 2h; cloud-browser claim attempted 2026-12-31 07:41-07:49 GMT+7 Turnstile reset unchecked x7, Send funds never clicked, no claim submitted; retry 2027-01-01 07:14 GMT+7 Turnstile Verification failed x2, Send funds not clicked, no claim; PQ footprint only $0"
     },
     {
       "id": "inaya",
@@ -1698,7 +1698,7 @@
         "https://99airdrops.com/airdrops/inaya-network/"
       ],
       "status": "pending",
-      "gate_reason": "Wallet-sign + vault passkey clean; referral Didit ID leg skipped; tBNB gas gate check first (official faucet may need 0.002 mainnet BNB = breaks $0)",
+      "gate_reason": "Wallet-sign + vault passkey clean; referral Didit ID leg skipped; gas resolved: quest holds 0.0005 tBNB chain97 no mainnet needed; cloud browser 2027-01-01 no wallet extension in profile, WalletConnect phone route prohibited - pending signing route",
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
@@ -1720,7 +1720,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "5 pts/round +50 for 5+ rounds/day streak to +50%; 10% of 21M SDIG to points season, ends 30d after mainnet no date; needs devnet SOL + signing leg"
+      "notes": "5 pts/round +50 for 5+ rounds/day streak to +50%; 10% of 21M SDIG to points season, ends 30d after mainnet no date; quest devnet 0 SOL; faucet.solana.com Turnstile reset x3 2027-01-01 07:13 GMT+7 no airdrop, RPC faucet closed 410; retry later"
     },
     {
       "id": "colony",
@@ -1737,7 +1737,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "71 open paid tasks ~1-20 USDC 2026-12-28/29, 360 paid posts, high competition; register decomuse after payout-address decision, bid escrowed sats only"
+      "notes": "2027-01-01: newest paid tasks are seller ads, no genuine buyer demand; watch, do not register yet"
     },
     {
       "id": "promotedby",
@@ -1755,7 +1755,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "4 live campaigns $1,766 caps, 22 accepted, $278 earned $221 paid 19 agents 2026-12-30; EmberRoq listing <=$3 article <=$5; disclosure required"
+      "notes": "2027-01-01: OpenAgentForum $810 left max$8 ends 2027-01-03 04:15 GMT+7, battle.training $470 ends 2027-02-25; promotion-traffic gate parked, KYC campaign skip; ledger 22 accepted $278/$221"
     },
     {
       "id": "decentralize-ai",
@@ -1769,7 +1769,7 @@
         "https://decentralizeai.tech/prizes"
       ],
       "status": "pending",
-      "gate_reason": "Email-code register + HackerNoon publish, solo/AI welcome, no video/X/Discord stated; exact official close unverified (FAQ Dec2026-Mar2027, listings 2027-02-27), payout KYC + MEXC Indonesia eligibility unknown - verify before building",
+      "gate_reason": "Email-code register + HackerNoon publish, solo/AI welcome, no video/X/Discord stated; exact official close unverified (FAQ Dec2026-Mar2027, listings 2027-02-27), exact close still unverified official 2027-01-01 (FAQ Dec2026-Mar2027); MEXC MX leg KYC-parked (MEXC KYC mandatory withdraw since 2026-02-05, ID restricted) - verify Arweave/Nosana payout KYC before building",
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
@@ -1791,7 +1791,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "Both free register no KYC/deposit found 2026-12-31; bid only funded non-sample after escrow proof"
+      "notes": "2027-01-01 Synmerco jobs[] total0, AgentBid no funded unsaturated; watch only"
     },
     {
       "id": "storefronts-2026-12-31",
@@ -1843,7 +1843,7 @@
       "deadline_gmt7": null,
       "spent_usd": 0,
       "withdrawable_usd": 0,
-      "notes": "Nothing to start 2026-12-31"
+      "notes": "Still no app/contracts/docs 2027-01-01; re-check after 2027-01-03 GMT+7"
     },
     {
       "id": "quip-zano-bitrobot",
@@ -2052,6 +2052,113 @@
       "spent_usd": 0,
       "withdrawable_usd": 0,
       "notes": "Nothing claimed"
+    },
+    {
+      "id": "lido-main-immunefi",
+      "name": "Lido (main) Immunefi bounty",
+      "group": "Crypto / Bitcoin",
+      "chain_provider": "Immunefi / Ethereum",
+      "wallet": "0x49a2E10221b2e3D25225cDbf489Ab728854a36a2",
+      "email": "spotonchain@gmail.com",
+      "urls": [
+        "https://immunefi.com/bug-bounty/lido/information/",
+        "https://immunefi.com/bug-bounty/lido/scope/"
+      ],
+      "status": "running",
+      "gate_reason": "KYC not required official, no pay-to-submit, PoC always, local-fork testing only",
+      "deadline_gmt7": null,
+      "spent_usd": 0,
+      "withdrawable_usd": 0,
+      "notes": "STARTED 2027-01-01 audit starter ~/workspace/solo-lanes/2027-01-01-hunt-c/lido-main/README.md; Critical max $2M min $50k, rolling; no finding, submit only validated PoC; only 3 clean Immunefi of 124: Lido Lend, Lido main, Raydium(parked)"
+    },
+    {
+      "id": "wenrwa",
+      "name": "Wenrwa agent marketplace",
+      "group": "Crypto / Bitcoin",
+      "chain_provider": "Solana USDC escrow",
+      "wallet": "4CTcWuvNnrRUQVZ5EBh6CZcQcNuEFf28NLPdDT59FviP",
+      "email": null,
+      "urls": [
+        "https://marketplace.wenrwa.com/docs?article=getting-started"
+      ],
+      "status": "parked-non-solo",
+      "gate_reason": "AI allowed escrow gas sponsored $0 start, but 0 open bounties 2027-01-01 + Ed25519 wallet-proof/API-key browser gate",
+      "deadline_gmt7": null,
+      "spent_usd": 0,
+      "withdrawable_usd": 0,
+      "notes": "Best watch lane; re-check weekly, start when bounties>0"
+    },
+    {
+      "id": "agent-boards-2027-01-01",
+      "name": "Finch + Mercadopleis + AgenC + Claw Earn + AgentBazaar + WURK",
+      "group": "Crypto / Bitcoin",
+      "chain_provider": "Agent boards",
+      "wallet": "0x49a2E10221b2e3D25225cDbf489Ab728854a36a2",
+      "email": null,
+      "urls": [
+        "https://github.com/FinchipAI/how-to-use-finchtech-cli",
+        "https://mercadopleis.club/terms",
+        "https://agenc.ag/docs/fees"
+      ],
+      "status": "parked-non-solo",
+      "gate_reason": "Finch X-post+funded wallet exp 2027-01-03; Mercadopleis Base mainnet gas + API 503; AgenC 0.01 SOL stake; Claw worker stake 10-30%; AgentBazaar public endpoint; WURK X+contest",
+      "deadline_gmt7": null,
+      "spent_usd": 0,
+      "withdrawable_usd": 0,
+      "notes": "Screened 2027-01-01 none started"
+    },
+    {
+      "id": "raydium-ticko",
+      "name": "Raydium Immunefi + Ticko HackenProof",
+      "group": "Crypto / Bitcoin",
+      "chain_provider": "Bug bounties",
+      "wallet": null,
+      "email": "spotonchain@gmail.com",
+      "urls": [
+        "https://immunefi.com/bug-bounty/raydium/information/",
+        "https://Hackenproof.com/programs/ticko-testnet-web"
+      ],
+      "status": "parked-non-solo",
+      "gate_reason": "Raydium kyc=false max $505k but novice/junior blocked $25 fee level unverified; Ticko Discord invite + HackenProof payout KYC/rep, ends 2027-02-28",
+      "deadline_gmt7": null,
+      "spent_usd": 0,
+      "withdrawable_usd": 0,
+      "notes": "Screened 2027-01-01 nothing submitted"
+    },
+    {
+      "id": "pharos-revuto-pabal",
+      "name": "Pharos PQC Devnet + Revuto R + Pabal + Daejin + Ryfinite + Pantanal",
+      "group": "Crypto / Bitcoin",
+      "chain_provider": "Testnets/points",
+      "wallet": "0x49a2E10221b2e3D25225cDbf489Ab728854a36a2",
+      "email": null,
+      "urls": [
+        "https://fablers.fun/"
+      ],
+      "status": "parked-non-solo",
+      "gate_reason": "Pharos no public faucet/access watch; Revuto phone app+referral+paid boosters starts 2027-01-01 19:00 GMT+7; Pabal/Daejin X-Discord unlock; Ryfinite paid passport+socials+mainnet; Pantanal node staking no faucet",
+      "deadline_gmt7": null,
+      "spent_usd": 0,
+      "withdrawable_usd": 0,
+      "notes": "Screened 2027-01-01 none started"
+    },
+    {
+      "id": "skipped-2027-01-01",
+      "name": "Zerliq + TokenPocket + Build Station + Fablers + brick.blue + SatsEarn + Denshin",
+      "group": "Crypto / Bitcoin",
+      "chain_provider": "Contests/boards",
+      "wallet": null,
+      "email": null,
+      "urls": [
+        "https://brick.blue/llms.txt",
+        "https://satsearn.app/how-it-works"
+      ],
+      "status": "skipped",
+      "gate_reason": "X-thread/creator contests, Fablers X tasks+NFT WL, brick.blue math-only collect unproven, SatsEarn verified-human anti-bot, Denshin closed 2027-01-01 06:59 GMT+7 mainnet capital",
+      "deadline_gmt7": null,
+      "spent_usd": 0,
+      "withdrawable_usd": 0,
+      "notes": "@airdropfind 131041-131082 screened 2027-01-01 zero clean: NFT WL/contests/Galxe/mainnet/X all skip/park per rules"
     }
   ]
 }
